@@ -1,0 +1,465 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aeris (@madamematcha) — Langganan Aplikasi Premium Mulai 2 Ribuan</title>
+  <link rel="icon" href="data:,">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="bg-warm-cream text-deep-moss font-body antialiased selection:bg-blush-pink selection:text-deep-moss">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Sticky Navbar (#FFF6EE) -->
+    <header class="sticky top-0 z-40 bg-warm-cream border-b border-blush-pink">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="#hero" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded-md bg-blush-pink flex items-center justify-center text-deep-moss shadow-sm">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">auto_awesome</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-moss tracking-tight leading-none">AERIS</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-moss-muted">@madamematcha</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#katalog" data-design-text-token="label-lg" class="font-label text-label-lg text-deep-moss hover:text-rose-pink-text transition-colors duration-state-change">Katalog Aplikasi</a>
+          <a href="#keunggulan" data-design-text-token="label-lg" class="font-label text-label-lg text-deep-moss hover:text-rose-pink-text transition-colors duration-state-change">Keunggulan</a>
+          <a href="#cara-order" data-design-text-token="label-lg" class="font-label text-label-lg text-deep-moss hover:text-rose-pink-text transition-colors duration-state-change">Cara Order</a>
+          <a href="#faq" data-design-text-token="label-lg" class="font-label text-label-lg text-deep-moss hover:text-rose-pink-text transition-colors duration-state-change">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#katalog" data-component-id="button-nav" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md sm:px-gutter-lg py-2.5 rounded-full bg-rose-pink text-rose-ink font-label text-label-lg whitespace-nowrap shadow-sm hover:bg-blush-pink transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Order Sekarang</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-blush-pink-soft text-deep-moss hover:bg-blush-pink transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden bg-warm-cream border-t border-blush-pink-soft px-gutter-md py-gutter-md">
+        <nav class="flex flex-col gap-gutter-sm">
+          <a href="#katalog" class="py-2 font-label text-label-lg text-deep-moss">Katalog Aplikasi</a>
+          <a href="#keunggulan" class="py-2 font-label text-label-lg text-deep-moss">Keunggulan</a>
+          <a href="#cara-order" class="py-2 font-label text-label-lg text-deep-moss">Cara Order</a>
+          <a href="#faq" class="py-2 font-label text-label-lg text-deep-moss">FAQ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. Hero Section (Dominant #F7C6CF) -->
+      <section id="hero" class="bg-blush-pink py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Column -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-olive-green text-rose-ink font-label text-label-sm shadow-sm">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">bolt</span>
+              <span data-design-text-token="label-sm">Paket Harian, Bulanan &amp; Tahunan • All Payment</span>
+            </span>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-deep-moss text-balance">
+              Langganan Aplikasi Premium Mulai 2 Ribuan Aja!
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-deep-moss max-w-prose text-pretty">
+              Nikmati akses streaming, drama, dan tools desain favorit dengan proses super cepat, akun legal bergaransi penuh, serta pilihan paket Sharing atau Private yang ramah di kantong.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="#katalog" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full border-2 border-rose-pink bg-rose-pink text-rose-ink font-label text-label-lg shadow-sm hover:bg-blush-pink-soft transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Lihat Price List</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="https://wa.me/6285643894036?text=Halo%20Aeris%2C%20saya%20mau%20tanya%20langganan%20aplikasi%20premium" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full border-2 border-deep-moss bg-transparent text-deep-moss font-label text-label-lg hover:bg-deep-moss hover:text-warm-cream transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Chat WA: 0856-4389-4036</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Floating Showcase Card (#FFF6EE) -->
+          <div class="lg:col-span-5">
+            <div class="bg-warm-cream rounded-xl p-gutter-lg border border-blush-border shadow-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-blush-pink-soft">
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-deep-moss">Paling Laris di Aeris</p>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-moss-muted">Harga mulai paket harian &amp; bulanan</p>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-olive-soft text-deep-moss font-label text-label-sm shrink-0">
+                  <span class="material-symbols-outlined text-label-lg text-olive-green" aria-hidden="true">bolt</span>
+                  <span data-design-text-token="label-sm">Instant Process</span>
+                </span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <a href="#katalog" class="bg-warm-cream-dim rounded-md p-gutter-md border border-blush-pink-soft hover:border-rose-pink transition-colors duration-state-change flex items-center gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-md bg-blush-pink-soft flex items-center justify-center text-rose-pink-text shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">movie</span>
+                  </div>
+                  <div class="min-w-0">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-deep-moss">Netflix</p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-rose-pink-text tabular-nums">Rp 5.000</p>
+                  </div>
+                </a>
+
+                <a href="#katalog" class="bg-warm-cream-dim rounded-md p-gutter-md border border-blush-pink-soft hover:border-rose-pink transition-colors duration-state-change flex items-center gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-md bg-olive-soft flex items-center justify-center text-deep-moss shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">palette</span>
+                  </div>
+                  <div class="min-w-0">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-deep-moss">Canva Pro</p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-rose-pink-text tabular-nums">Rp 2.000</p>
+                  </div>
+                </a>
+
+                <a href="#katalog" class="bg-warm-cream-dim rounded-md p-gutter-md border border-blush-pink-soft hover:border-rose-pink transition-colors duration-state-change flex items-center gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-md bg-blush-pink-soft flex items-center justify-center text-rose-pink-text shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">videocam</span>
+                  </div>
+                  <div class="min-w-0">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-deep-moss">CapCut</p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-rose-pink-text tabular-nums">Rp 8.000</p>
+                  </div>
+                </a>
+
+                <a href="#katalog" class="bg-warm-cream-dim rounded-md p-gutter-md border border-blush-pink-soft hover:border-rose-pink transition-colors duration-state-change flex items-center gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-md bg-olive-soft flex items-center justify-center text-deep-moss shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">tv</span>
+                  </div>
+                  <div class="min-w-0">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-deep-moss">Disney+</p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-rose-pink-text tabular-nums">Rp 5.000</p>
+                  </div>
+                </a>
+
+                <a href="#katalog" class="bg-warm-cream-dim rounded-md p-gutter-md border border-blush-pink-soft hover:border-rose-pink transition-colors duration-state-change flex items-center gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-md bg-blush-pink-soft flex items-center justify-center text-rose-pink-text shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">live_tv</span>
+                  </div>
+                  <div class="min-w-0">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-deep-moss">Viu Prem</p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-rose-pink-text tabular-nums">Rp 3.000</p>
+                  </div>
+                </a>
+
+                <a href="#katalog" class="bg-warm-cream-dim rounded-md p-gutter-md border border-blush-pink-soft hover:border-rose-pink transition-colors duration-state-change flex items-center gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-md bg-olive-soft flex items-center justify-center text-deep-moss shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">theaters</span>
+                  </div>
+                  <div class="min-w-0">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-deep-moss">HBO</p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-rose-pink-text tabular-nums">Rp 5.000</p>
+                  </div>
+                </a>
+              </div>
+
+              <div class="flex items-center justify-between pt-gutter-xs text-moss-muted">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm flex items-center gap-1">
+                  <span class="material-symbols-outlined text-olive-green text-label-lg" aria-hidden="true">verified_user</span>
+                  Garansi Full Anti Limit
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-moss">12 Aplikasi Tersedia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Why Choose Aeris (Keunggulan) -->
+      <section id="keunggulan" class="bg-warm-cream py-section border-b border-blush-pink-soft">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl">
+          <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-moss text-balance">
+              Kenapa Langganan di Aeris?
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-moss-muted text-pretty">
+              Solusi langganan aplikasi premium yang praktis, fleksibel, dan terpercaya untuk kebutuhan harian maupun bulanan.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-warm-cream rounded-xl p-gutter-lg border border-blush-border shadow-sm flex flex-col gap-gutter-sm">
+              <div class="w-12 h-12 rounded-md bg-olive-soft flex items-center justify-center text-olive-green">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">schedule</span>
+              </div>
+              <h3 data-design-text-token="label-lg" class="font-title text-label-lg text-deep-moss">Bisa Paket Harian &amp; Bulanan</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                Butuh akses dadakan 1 hari, 7 hari, atau langganan 1 tahun penuh? Semua tersedia fleksibel.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-warm-cream rounded-xl p-gutter-lg border border-blush-border shadow-sm flex flex-col gap-gutter-sm">
+              <div class="w-12 h-12 rounded-md bg-olive-soft flex items-center justify-center text-olive-green">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">group</span>
+              </div>
+              <h3 data-design-text-token="label-lg" class="font-title text-label-lg text-deep-moss">Opsi Sharing &amp; Private</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                Pilih akun Sharing yang super hemat atau akun Private eksklusif yang bebas kamu atur sendiri.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-warm-cream rounded-xl p-gutter-lg border border-blush-border shadow-sm flex flex-col gap-gutter-sm">
+              <div class="w-12 h-12 rounded-md bg-olive-soft flex items-center justify-center text-olive-green">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span>
+              </div>
+              <h3 data-design-text-token="label-lg" class="font-title text-label-lg text-deep-moss">Garansi Full</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                Setiap akun dilindungi garansi penuh sesuai masa aktif. Kendala login? Langsung kami bantu ganti.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-warm-cream rounded-xl p-gutter-lg border border-blush-border shadow-sm flex flex-col gap-gutter-sm">
+              <div class="w-12 h-12 rounded-md bg-olive-soft flex items-center justify-center text-olive-green">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">payments</span>
+              </div>
+              <h3 data-design-text-token="label-sm" class="font-title text-label-sm text-deep-moss">Payment: All (QRIS/E-Wallet/Bank)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                Bayar mudah lewat QRIS, DANA, GoPay, OVO, ShopeePay, hingga transfer bank tanpa ribet.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Interactive Product Catalog Grid ("Price List Aeris") -->
+      <section id="katalog" class="bg-warm-cream py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="inline-flex self-start px-3 py-1 rounded-full bg-blush-pink-soft text-rose-pink-text font-label text-label-sm">
+                Katalog Resmi @madamematcha
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-moss">
+                Price List Aeris
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                Pilih tipe akun dan durasi pada kartu produk, lalu klik Order via WA untuk langsung terhubung ke admin.
+              </p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+              <div role="tablist" aria-label="Filter Kategori Aplikasi" class="inline-flex flex-wrap items-center gap-gutter-xs p-1.5 rounded-full bg-warm-cream-dim border border-blush-border">
+                <button role="tab" type="button" data-category="all" aria-selected="true" class="category-tab px-gutter-md py-2 rounded-full bg-rose-pink text-rose-ink font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Semua (12)</span>
+                </button>
+                <button role="tab" type="button" data-category="streaming" aria-selected="false" class="category-tab px-gutter-md py-2 rounded-full bg-transparent text-deep-moss hover:bg-blush-pink-soft font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Streaming &amp; Drama</span>
+                </button>
+                <button role="tab" type="button" data-category="editing" aria-selected="false" class="category-tab px-gutter-md py-2 rounded-full bg-transparent text-deep-moss hover:bg-blush-pink-soft font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Editing &amp; Desain</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Column Product Grid -->
+          <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Product cards injected by script -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. How to Order (Cara Order) on #F7C6CF -->
+      <section id="cara-order" class="bg-blush-pink py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl">
+          <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-moss text-balance">
+              Cara Order di Aeris
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-deep-moss text-pretty">
+              Cukup 3 langkah simpel, akun premium langsung aktif dan siap dipakai dalam hitungan menit.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full bg-warm-cream rounded-xl p-gutter-lg border border-blush-border shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <!-- COMPONENT: badge-numeric -->
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-olive-green text-rose-ink font-title text-title-md tabular-nums">
+                  <span data-design-text-token="title-md">1</span>
+                </span>
+                <span class="material-symbols-outlined text-olive-green text-headline-md" aria-hidden="true">touch_app</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-moss">1. Pilih Aplikasi &amp; Durasi</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                Tentukan aplikasi favoritmu di Price List Aeris, pilih tipe akun (Sharing/Private), dan sesuaikan durasinya.
+              </p>
+            </article>
+
+            <article class="h-full bg-warm-cream rounded-xl p-gutter-lg border border-blush-border shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-olive-green text-rose-ink font-title text-title-md tabular-nums">
+                  <span data-design-text-token="title-md">2</span>
+                </span>
+                <span class="material-symbols-outlined text-olive-green text-headline-md" aria-hidden="true">qr_code_2</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-moss">2. Klik Order &amp; Bayar (All Payment)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                Klik tombol &#34;Order via WA&#34; untuk kirim format pesanan otomatis, lalu bayar via QRIS, E-Wallet, atau Transfer Bank.
+              </p>
+            </article>
+
+            <article class="h-full bg-warm-cream rounded-xl p-gutter-lg border border-blush-border shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-olive-green text-rose-ink font-title text-title-md tabular-nums">
+                  <span data-design-text-token="title-md">3</span>
+                </span>
+                <span class="material-symbols-outlined text-olive-green text-headline-md" aria-hidden="true">mark_chat_read</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-moss">3. Akun Dikirim via WhatsApp</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                Setelah pembayaran terkonfirmasi, detail akun atau link invite langsung dikirim admin lewat WhatsApp.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FAQ Section on #FFF6EE -->
+      <section id="faq" class="bg-warm-cream py-section">
+        <div class="max-w-4xl mx-auto px-gutter-md md:px-gutter-xl">
+          <div class="text-center mb-gutter-xl flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-moss">
+              Pertanyaan yang Sering Ditanyakan
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-moss-muted">
+              Masih ragu? Cek jawaban seputar tipe akun, garansi, dan cara klaim di bawah ini.
+            </p>
+          </div>
+
+          <!-- COMPONENT: accordion-group -->
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-md">
+            <details open class="group bg-warm-cream rounded-lg border border-blush-border p-gutter-lg shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-title text-title-md text-deep-moss">
+                <span data-design-text-token="title-md">Apa perbedaan akun Sharing dan Private?</span>
+                <span class="material-symbols-outlined text-rose-pink-text transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-sm mt-gutter-sm border-t border-blush-pink-soft">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                  Akun <strong>Sharing</strong> digunakan bersama pembeli lain dengan profil terpisah (seperti Netflix 1p1u atau 1p2u), sehingga harganya jauh lebih hemat. Sedangkan akun <strong>Private</strong> hanya milik kamu sendiri, bebas ganti profil/password (sesuai ketentuan app), dan bebas limit layar.
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-warm-cream rounded-lg border border-blush-border p-gutter-lg shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-title text-title-md text-deep-moss">
+                <span data-design-text-token="title-md">Bagaimana ketentuan garansi full di Aeris?</span>
+                <span class="material-symbols-outlined text-rose-pink-text transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-sm mt-gutter-sm border-t border-blush-pink-soft">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                  Semua paket di Aeris mendapatkan garansi penuh selama masa aktif langganan berjalan, selama pembeli mengikuti aturan penggunaan (tidak mengubah email/password pada akun Sharing dan tidak login melebihi batas perangkat yang ditentukan).
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-warm-cream rounded-lg border border-blush-border p-gutter-lg shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-title text-title-md text-deep-moss">
+                <span data-design-text-token="title-md">Bagaimana cara klaim garansi jika akun bermasalah?</span>
+                <span class="material-symbols-outlined text-rose-pink-text transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-sm mt-gutter-sm border-t border-blush-pink-soft">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                  Cukup screenshot kendala yang muncul dan kirim ke WhatsApp admin di 0856-4389-4036 beserta bukti transfer/order. Admin akan segera melakukan pengecekan dan memberikan perbaikan atau akun pengganti.
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-warm-cream rounded-lg border border-blush-border p-gutter-lg shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-title text-title-md text-deep-moss">
+                <span data-design-text-token="title-md">Metode pembayaran apa saja yang diterima?</span>
+                <span class="material-symbols-outlined text-rose-pink-text transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-sm mt-gutter-sm border-t border-blush-pink-soft">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-moss-muted">
+                  Aeris mendukung All Payment: QRIS (bisa scan dari m-banking &amp; e-wallet apa saja), DANA, GoPay, OVO, ShopeePay, dan Transfer Bank.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Footer (Deep Moss #575527 with #FFF6EE text) -->
+    <footer class="bg-deep-moss text-warm-cream py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-start">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-warm-cream">AERIS • @madamematcha</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-blush-pink-soft max-w-sm">
+            Toko digital langganan aplikasi premium harian, bulanan, dan tahunan yang amanah, cepat, dan bergaransi penuh.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-warm-cream">Kontak &amp; Order</h3>
+          <a href="https://wa.me/6285643894036" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-blush-pink-soft hover:text-warm-cream transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span>WhatsApp Order: 0856-4389-4036</span>
+          </a>
+          <a href="https://x.com/madamematcha" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-blush-pink-soft hover:text-warm-cream transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">alternate_email</span>
+            <span>X (Twitter): @madamematcha</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-warm-cream">Metode Pembayaran</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-blush-pink-soft">
+            Payment: All (QRIS, DANA, GoPay, OVO, ShopeePay, Transfer Bank)
+          </p>
+          <span class="inline-flex self-start items-center gap-1.5 px-3 py-1 rounded-full bg-olive-green text-rose-ink font-label text-label-sm">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">check_circle</span>
+            <span>Proses Kilat &amp; Bergaransi</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl mt-gutter-xl pt-gutter-md border-t border-moss-muted flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-blush-pink-soft">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm">© 2026 Aeris (@madamematcha). Semua hak dilindungi.</p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm">Strawberry Matcha Digital Store</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Variant Details Modal -->
+  <div id="variant-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-deep-moss/50" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-warm-cream rounded-xl border border-blush-border shadow-xl max-w-md w-full p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-blush-pink-soft">
+        <div>
+          <h3 id="modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-deep-moss">Detail Varian</h3>
+          <p id="modal-subtitle" data-design-text-token="label-sm" class="font-label text-label-sm text-moss-muted">Daftar lengkap harga &amp; paket</p>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Tutup detail varian" class="w-9 h-9 rounded-full bg-blush-pink-soft text-deep-moss hover:bg-blush-pink inline-flex items-center justify-center transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="modal-body" class="flex flex-col gap-gutter-sm text-body-md text-deep-moss"></div>
+      <a id="modal-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-3 rounded-full bg-rose-pink text-rose-ink font-label text-label-lg hover:bg-blush-pink transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+        <span>Order via WA Sekarang</span>
+      </a>
+    </div>
+  </div>
+
+</body></html>
