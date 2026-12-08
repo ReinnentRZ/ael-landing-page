@@ -346,7 +346,25 @@
   }
 
   function buildWaUrl(product, type, duration, price) {
-    const text = `Halo Aeris (@madamematcha), saya mau order:\n• Aplikasi: ${product.name}\n• Tipe: ${type}\n• Durasi: ${duration}\n• Estimasi Harga: ${price}\n\nMohon info pembayarannya ya!`;
+    const text = [
+      '✧  ˖ ࣪ .  ᨦ  formᥙᥣιr ρᥱmbᥱᥣιᥲᥒ  ദ  . ࣪ ˖  ʚĭɞ',
+      '',
+      '──────ིྀ꒰˖♡۫˖꒱ིྀ──────',
+      '',
+      `    ࣪𓇼˙˖° aplikasi : ${product.name}`,
+      '    ࣪𓇼˙˖° nomor hp : ',
+      '    ࣪𓇼˙˖° email : (jika diperlukan)',
+      `    ࣪𓇼˙˖° durasi : ${duration}`,
+      `    ࣪𓇼˙˖° type : ${type}`,
+      `    ࣪𓇼˙˖° estimasi harga : ${price}`,
+      '    ࣪𓇼˙˖° lokasi login : ',
+      '    ࣪𓇼˙˖° merk device : ',
+      '',
+      '──────ིྀ꒰˖♡۫˖꒱ིྀ──────',
+      '',
+      '',
+      '꒰  🖇️.   thᥱ fιrst stᥱρ 🔥⊹  that must be done 🍵﹟  is to fill out the form ៸៸🍓 so thᥲt ᥲᥱrιs ᥴᥲᥒ ᥴoᥒtιᥒᥙᥱ thᥱ sᥱrvιᥴᥱ  ៹  🔮𓂃 ⩇ . ⩇⩇'
+    ].join('\n');
     return `${WA_BASE_URL}?text=${encodeURIComponent(text)}`;
   }
 
