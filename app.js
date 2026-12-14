@@ -859,5 +859,82 @@
     });
   }
 
+  function initHeroRotatingPhrase() {
+    const phraseEl = document.getElementById('hero-rotating-phrase');
+    if (!phraseEl) return;
+
+    const phrases = [
+      'mulai Rp 2.000.',
+      'harian hingga tahunan.',
+      'bergaransi penuh.'
+    ];
+    let index = 0;
+
+    setInterval(() => {
+      index = (index + 1) % phrases.length;
+      phraseEl.textContent = phrases[index];
+    }, 2800);
+  }
+
+  function initSpotlight() {
+    const tabsWrap = document.getElementById('spotlight-tabs');
+    const badgeEl = document.getElementById('spotlight-badge');
+    const titleEl = document.getElementById('spotlight-title');
+    const summaryEl = document.getElementById('spotlight-summary');
+    const defaultLabelEl = document.getElementById('spotlight-default-label');
+    const priceEl = document.getElementById('spotlight-price');
+    const waEl = document.getElementById('spotlight-wa-link');
+    if (!tabsWrap || !titleEl || !priceEl || !waEl) return;
+
+    const spotlightIds = ['canva', 'netflix', 'viu', 'disney', 'capcut', 'hbo'];
+    const spotlightProducts = spotlightIds
+      .map((id) => PRODUCTS.find((item) => item.id === id))
+      .filter(Boolean);
+    if (spotlightProducts.length === 0) return;
+
+    let activeId = spotlightProducts[0].id;
+
+    function renderSpotlight() {
+      const product = spotlightProducts.find((item) => item.id === activeId) || spotlightProducts[0];
+      const firstType = Object.keys(product.prices)[0];
+      const firstDuration = Object.keys(product.prices[firstType])[0];
+      const firstPrice = product.prices[firstType][firstDuration];
+
+      if (badgeEl) badgeEl.textContent = product.badge;
+      titleEl.textContent = product.name;
+      if (summaryEl) summaryEl.textContent = product.summary;
+      if (defaultLabelEl) defaultLabelEl.textContent = `${firstType} · ${firstDuration}`;
+      priceEl.textContent = firstPrice;
+
+      waEl.href = buildWaUrl(product, firstType, firstDuration, firstPrice);
+      waEl.setAttribute(
+        'aria-label',
+        `Order ${product.name} (${firstType}, ${firstDuration}) via WhatsApp`
+      );
+
+      const buttons = spotlightProducts.map((item) => {
+        const isSelected = item.id === product.id;
+        const btn = createEl(
+          'button',
+          `spotlight-tab${isSelected ? ' is-active' : ''}`,
+          item.name
+        );
+        btn.type = 'button';
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-selected', String(isSelected));
+        btn.addEventListener('click', () => {
+          activeId = item.id;
+          renderSpotlight();
+        });
+        return btn;
+      });
+      tabsWrap.replaceChildren(...buttons);
+    }
+
+    renderSpotlight();
+  }
+
   renderProducts();
+  initHeroRotatingPhrase();
+  initSpotlight();
 })();
